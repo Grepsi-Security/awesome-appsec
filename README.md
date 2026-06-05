@@ -417,6 +417,10 @@ The top ten most common and critical security vulnerabilities found in web appli
 
 ### Tools
 
+#### [Grepsi Threat Modelling](https://grepsi-sec.com/threat-model/)
+
+Free, browser-based OWASP threat modelling tool with STRIDE and LINDDUN support, interactive data flow diagrams, and PDF export. No sign-up required.
+
 #### [Qualys SSL Labs](https://www.ssllabs.com/)
 
 The infamous suite of SSL and TLS tools.
